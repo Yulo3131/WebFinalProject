@@ -1,0 +1,318 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------- COLOR THEME ---------- */
+:root {
+    --primary: #003366;   /* Deep Blue */
+    --secondary: #f4b41a; /* Gold */
+    --light: #ffffff;
+    --dark: #222;
+}
+
+/* ---------- BODY ---------- */
+body {
+    background: #ffffff;
+    color: var(--dark);
+}
+
+/* ---------- NAVBAR ---------- */
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    width: 100%;
+    background: var(--primary);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+/* Style for the left group of links */
+.nav-left {
+    display: flex;
+    gap: 25px;
+}
+
+/* Style for the right group of links and user info */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Style for all links inside the nav */
+.navbar a {
+    color: var(--light);
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+/* Style for the user's name (the span) */
+.nav-right span {
+    color: var(--light);
+    font-size: 18px;
+}
+
+/* Hover effect */
+.navbar a:hover {
+    color: var(--secondary);
+}
+
+/* Active link style */
+.navbar a.active {
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+/* Hover effect */
+.navbar a:hover {
+    color: var(--secondary);
+}
+
+/* Active link style */
+.navbar a.active {
+    color: var(--secondary);
+    font-weight: bold;
+}
+/* ---------- HERO SECTION ---------- */
+.hero {
+    background: url('https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    color: var(--light);
+    text-shadow: 2px 2px 8px #000;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.hero button {
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.hero button:hover {
+    background: #ffcc33;
+}
+
+/* ---------- SECTION BASE ---------- */
+section {
+    padding: 80px 60px;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+/* ---------- ABOUT SECTION ---------- */
+.about {
+    background: var(--light);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 10px;
+}
+
+/* ---------- SERVICES ---------- */
+.services {
+    background: #f7f7f7;
+}
+
+.service-list {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.service-box {
+    width: 30%;
+    background: var(--light);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.service-box h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    line-height: 1.5;
+}
+
+/* ---------- FLEET SECTION ---------- */
+.fleet {
+    background: var(--light);
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.car-card h3 {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.car-card p {
+    color: var(--primary);
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.car-card button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: var(--primary);
+    color: var(--light);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.car-card button:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+/* ---------- RESERVATION FORM ---------- */
+.reservation-form {
+    width: 450px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.reservation-form label {
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+}
+
+.reservation-form input,
+.reservation-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.reservation-form button {
+    margin-top: 20px;
+    width: 100%;
+    background: var(--primary);
+    color: var(--light);
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.reservation-form button:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: var(--primary);
+    color: var(--light);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about img {
+        width: 80%;
+    }
+
+    .service-list {
+        flex-direction: column;
+    }
+
+    .service-box {
+        width: 100%;
+    }
+
+    .car-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .reservation-form {
+        width: 100%;
+    }
+
+    section {
+        padding: 60px 25px;
+    }
+}
